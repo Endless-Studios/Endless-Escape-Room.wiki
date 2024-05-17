@@ -10,4 +10,4 @@ Or edit the position, rotation, and scale values on the Transform Component of t
 
 Pretty easy, but this is just some random cube, let's make it do something...
 
-Next: [Making an Inspectable Item](Making%20An%20Inspectable%20Item)
+# Next: [Making an Inspectable Item](Making%20An%20Inspectable%20Item)
