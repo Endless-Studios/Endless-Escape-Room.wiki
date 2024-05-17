@@ -28,3 +28,5 @@ Now click the “No Function” dropdown and Select GameObject, then SetActive (
 Leave the box unchecked. This will tell the bool to be false when the event is received.
 
 Now play the game and try interacting with our gray cube! ![image](uploads/0c8e4b9d2e620019971ec58a7f0a7084/image.png)
+
+# Next: [Making a Useable Item](Making%20a%20Useable%20Item)
