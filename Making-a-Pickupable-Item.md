@@ -9,7 +9,7 @@ With the object selected, click on the Add Component Button. Search for “Picku
 \
 You can do this with all kind of components.\
 \
-Our interactable system requires a collider for them to work, so make sure you have some kind of collider component on your object as well before moving on. 
+Our interactable system requires a collider for them to work, so make sure you have some kind of collider component on your object as well before moving on.
 
 ![image](uploads/240f422c14c7303981cefe731864afa2/image.png)
 
@@ -22,3 +22,5 @@ These settings will allow you to set how the object is positioned and rotated wh
 You can also name the object and give an interaction prompt, this is a great way to give more information to your players.
 
 ![image](uploads/dc0aba9fa628a631096c81e3253692ce/image.png)
+
+# Next: [Creating a Material](Creating%20a%20Material)
