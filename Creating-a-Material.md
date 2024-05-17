@@ -28,8 +28,10 @@ Drag your new material into the Element 0 slot of the materials section.
 
 Now we can tell the difference between our cubes!
 
- ![image](uploads/f0d8b4b53b06a2aaa1cfc2ab376b94a8/image.png)
+![image](uploads/f0d8b4b53b06a2aaa1cfc2ab376b94a8/image.png)
 
 There’s a lot more you can do with materials, like adding textures, or changing how metallic and smooth a material is.
 
-If you’d like to see some examples, just filter objects by type: Materials in the project search bar. ![image](uploads/1b7802ec3a55b58056d39c52eaa358c7/image.png)
+# If you’d like to see some examples, just filter objects by type: Materials in the project search bar. ![image](uploads/1b7802ec3a55b58056d39c52eaa358c7/image.png)
+
+# Next: [Events](Events)
