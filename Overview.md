@@ -13,5 +13,17 @@ One of our core object scripts, "Inspectable". Notice that it has two events cal
 Using this knowledge we can create objects that have events that can talk to other events and so on, making complex gameplay without touching code! Of course, if you want to script, you can create new objects, and even extend what objects can do, using events to add your own new gameplay to the project.
 
 There are a few ways to get started, but the best thing to do when jumping into The Escape Room is to visit **The Museum Level**.
+![image](uploads/e429ccc9cba2f688a57c783adcde10d2/image.png)
+
 
 This level has examples of all kinds of objects, as well as 2 different player controllers, and last but not least some examples of static baked lighting using our level kits.
+![image](uploads/7e7ae021353ace653a1d0f28507b6637/image.png)
+
+To go to the Museum Scene, go to File-\>Open Scene
+![image](uploads/cb331c072cfbc9585e4131892c08ae45/image.png)
+
+Navigate to the Scenes folder and look for
+
+If you want to just dive in and get started, simply go to File-\>New Scene
+
+We have a very bare bones template scene with all the correct lighting and fx, as well as a player character in there to get started.
