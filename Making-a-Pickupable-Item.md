@@ -9,7 +9,9 @@ With the object selected, click on the Add Component Button. Search for “Picku
 \
 You can do this with all kind of components.\
 \
-Our interactable system requires a collider for them to work, so make sure you have some kind of collider component on your object as well before moving on. ![image](uploads/240f422c14c7303981cefe731864afa2/image.png)
+Our interactable system requires a collider for them to work, so make sure you have some kind of collider component on your object as well before moving on. 
+
+![image](uploads/240f422c14c7303981cefe731864afa2/image.png)
 
 ## Settings
 
