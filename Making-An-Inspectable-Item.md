@@ -1,4 +1,4 @@
-Inspectables are one of the more simple objects you can make. It is great for when you want your players to be able to look at an object, but not take it with them. Inspectables will always go back to the spot the player picked them up from.
+Inspectables are one of the more simple objects you can make. They are great for when you want your players to be able to look at an object, but not take it with them. Inspectables will always go back to the spot the player picked them up from.
 
 ![image](uploads/42fa506edc4a17e871e260907a48bd4e/image.png)
 
