@@ -18,3 +18,5 @@ Unity works off of these components. Each objects components executes it's own c
 The settings allow you to setup it’s name as well as it’s orientation when picking it up to inspect it!
 
 ![image](uploads/fbed197b4c9030cfa6ee8e47d67d2824/image.png)Now press play at the top of Unity's screen, and go test out your fancy new inspectable cube!
+
+# Next: [Making a Pickupable Item](Making%20a%20Pickupable%20Item)
