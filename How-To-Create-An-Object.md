@@ -9,3 +9,5 @@ Position, scale and rotate the object by either adjusting the object in the 3d s
 Or edit the position, rotation, and scale values on the Transform Component of the object. ![image](uploads/ed47585274717892aecfb2170f902f77/image.png)
 
 Pretty easy, but this is just some random cube, let's make it do something...
+
+Next: [Making an Inspectable Item](Making%20An%20Inspectable%20Item)
